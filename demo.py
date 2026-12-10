@@ -4,7 +4,7 @@ import argparse
 import importlib
 import sys
 
-import activation_script  # Регистрирует URL-обработчик.
+import activation_script
 
 
 def main():

@@ -71,7 +71,6 @@ def install_url_hook():
     if url_hook not in sys.path_hooks:
         sys.path_hooks.append(url_hook)
 
-    # Ранее проверенный URL мог быть сохранён как путь без импортёра.
     for path in list(sys.path_importer_cache):
         if isinstance(path, str) and path.startswith(("http://", "https://")):
             sys.path_importer_cache.pop(path, None)
